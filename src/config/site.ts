@@ -424,6 +424,60 @@ export const siteConfig = {
   },
 
   contents: [
+    {
+      title: "SoftSeason",
+      type: "E-commerce Website",
+      description:
+        "An e-commerce storefront for SoftSeason, a modern furniture brand. Contributed to the front-end build and maintenance of the site, focusing on responsive layouts, product discovery, and a smooth shopping experience across devices. Designed interfaces myself and collaborated with designers in Figma, built conversion-focused landing pages, developed an interactive 3D product viewer, and managed Klaviyo email marketing through automated flows and campaigns. Also responsible for the admin side of the platform, owning store management and back-office workflows.",
+      feature_list: [
+        {
+          title: "Storefront Development",
+          description:
+            "Built and maintained responsive storefront sections and product pages.",
+        },
+        {
+          title: "Product Catalog",
+          description:
+            "Structured product listings and collections for easy browsing and discovery.",
+        },
+        {
+          title: "Responsive Experience",
+          description:
+            "Optimized layouts and interactions for mobile, tablet, and desktop.",
+        },
+        {
+          title: "UI Design & Figma Collaboration",
+          description:
+            "Designed interfaces independently and worked with designers in Figma to refine layouts, components, and visual consistency.",
+        },
+        {
+          title: "3D Product Viewer",
+          description:
+            "Built an interactive 3D viewer that lets customers rotate and inspect products in real time.",
+        },
+        {
+          title: "Admin & Back-Office",
+          description:
+            "Responsible for the admin side of the platform, covering store management, product and order workflows, and day-to-day content operations.",
+        },
+        {
+          title: "Landing Pages",
+          description:
+            "Designed and built conversion-focused landing pages for promotions and product launches.",
+        },
+        {
+          title: "Klaviyo Email Flows & Campaigns",
+          description:
+            "Set up and managed automated email flows and one-off campaigns in Klaviyo, including segmentation, content, and performance tracking.",
+        },
+      ],
+      imageSrc:
+        "https://api.microlink.io/?url=https%3A%2F%2Fsoftseason.ca%2F&screenshot=true&meta=false&embed=screenshot.url",
+      stack: ["shopify", "javascript", "css", "tailwind", "threejs", "klaviyo", "figma"],
+      url: {
+        demo: "https://softseason.ca/",
+      },
+    },
         {
       title: "Workflo Official Site",
       type: "Project Management Tool",
@@ -525,7 +579,6 @@ export const siteConfig = {
       imageSrc: "Screenshot 2025-04-14040625.webp",
       stack: ["typescript", "tailwind", "nextjs", "supabase", "stripe"],
       url: {
-        demo: "https://gummybook.com",
         github: "",
       },
     },
@@ -805,13 +858,23 @@ export const siteConfig = {
 
   ExperienceData: [
     {
+      title: "SoftSeason",
+      duration: "1 year",
+      role: "Frontend Developer",
+      stack: ["shopify", "javascript", "css", "tailwind", "threejs", "klaviyo", "figma"],
+      description:
+        "Building and maintaining responsive, user-focused web applications. Implement new features, refine the UI, and collaborate with design and back-end teams to deliver reliable solutions that meet user needs and business goals. Take ownership of the admin side of the platform, design interfaces myself and collaborate with designers in Figma, build landing pages and 3D product viewers, and manage Klaviyo email flows and campaigns.",
+      startDate: "December 2025",
+    },
+    {
       title: "Workflo",
-      duration: "Ongoing",
+      duration: "6 months",
       role: "Contract Frontend Developer",
       stack: ["react", "redux"],
       description:
         "Enhanced and maintained the front-end of Workflo webapp. My responsibilities include implementing new features, beautifying UI, and ensuring a seamless user experience. I collaborate closely with the design and back-end teams to deliver high-quality solutions that meet user needs and business goals.",
       startDate: "June 2025",
+      endDate: "December 2025",
     },
     {
       title: "Azimi Auto Parts",
